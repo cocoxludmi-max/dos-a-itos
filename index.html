@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Dos años</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: radial-gradient(circle at top, #1b1b2f, #0f0f1a);
+      font-family: 'Georgia', serif;
+      color: #f2f2f2;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.06);
+      border-radius: 20px;
+      padding: 40px 30px;
+      max-width: 420px;
+      width: 90%;
+      text-align: center;
+      box-shadow: 0 0 30px rgba(0,0,0,0.4);
+    }
+
+    h1 {
+      font-size: 2.2em;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 1.05em;
+      margin-bottom: 30px;
+      opacity: 0.85;
+    }
+
+    button {
+      background: transparent;
+      border: 1px solid rgba(255,255,255,0.4);
+      color: #fff;
+      padding: 12px 22px;
+      margin: 10px;
+      border-radius: 30px;
+      font-size: 0.95em;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    button:hover {
+      background: rgba(255,255,255,0.15);
+      transform: translateY(-2px);
+    }
+
+    .hidden {
+      display: none;
+      margin-top: 25px;
+      font-style: italic;
+      opacity: 0.9;
+    }
+
+    .footer {
+      margin-top: 35px;
+      font-size: 0.85em;
+      opacity: 0.6;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="card">
+    <h1>Dos años</h1>
+    <p>Elegí un botón.<br>No hay orden.</p>
+
+    <button onclick="show('uno')">Primer año</button>
+    <button onclick="show('dos')">Segundo año</button>
+    <button onclick="show('ahora')">Hoy</button>
+    <button onclick="show('siempre')">Siempre</button>
+
+    <div id="uno" class="hidden">
+      El comienzo.  
+      Lo nuevo.  
+      Las ganas.  
+      Todo lo que parecía infinito.
+    </div>
+
+    <div id="dos" class="hidden">
+      Lo real.  
+      Lo difícil.  
+      Aprender.  
+      Seguir amandonos.
+    </div>
+
+    <div id="ahora" class="hidden">
+      Un momento frágil.  
+      Silencios.   
+      Mirarnos distinto.  
+      Todavía seguir.
+    </div>
+
+    <div id="siempre" class="hidden">
+      Lo que fue verdadero  
+      nunca desaparece.
+    </div>
+
+    <div class="footer">
+      Dos años no se explican.  
+      Se sienten con el corazon.
+    </div>
+  </div>
+
+  <script>
+    function show(id) {
+      const sections = document.querySelectorAll('.hidden');
+      sections.forEach(sec => sec.style.display = 'none');
+      document.getElementById(id).style.display = 'block';
+    }
+  </script>
+</body>
+</html>
